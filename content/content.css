@@ -1,0 +1,21 @@
+:root {
+  --wh-bg: #fff2a8;
+  --wh-outline: #f2c200;
+  --wh-text: inherit;
+}
+
+.word-highlighter__mark {
+  background: var(--wh-bg);
+  color: var(--wh-text);
+  outline: 2px solid var(--wh-outline);
+  outline-offset: 1px;
+  border-radius: 4px;
+  padding: 0 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.word-highlighter__mark[data-wh-selected="true"] {
+  --wh-bg: #ffd1dc;
+  --wh-outline: #ff5a8a;
+}

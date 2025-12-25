@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Word Highlighter</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="wrap" aria-label="Word Highlighter settings">
+      <header class="header">
+        <h1>Word Highlighter</h1>
+        <p class="sub">Highlight your chosen words on the current page.</p>
+      </header>
+
+      <section class="card" aria-label="Toggles">
+        <label class="row">
+          <input id="enabled" type="checkbox" />
+          <span>Enabled</span>
+        </label>
+
+        <label class="row">
+          <input id="wholeWord" type="checkbox" />
+          <span>Whole-word match</span>
+        </label>
+      </section>
+
+      <section class="card" aria-label="Words list">
+        <div class="row row--top">
+          <label for="wordInput" class="label">Add a word</label>
+          <div class="inline">
+            <input id="wordInput" type="text" placeholder="e.g. budget" autocomplete="off" />
+            <button id="addBtn" class="btn" type="button">Add</button>
+          </div>
+        </div>
+
+        <div class="listHeader">
+          <span>Your words</span>
+          <button id="clearBtn" class="btn btn--ghost" type="button">Clear</button>
+        </div>
+
+        <ul id="wordsList" class="list" role="list"></ul>
+
+        <div class="footer">
+          <button id="refreshBtn" class="btn btn--secondary" type="button">
+            Re-highlight page
+          </button>
+        </div>
+      </section>
+
+      <p class="hint">
+        Tip: Keep the list small for best performance on very large pages.
+      </p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
